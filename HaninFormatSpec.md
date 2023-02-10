@@ -286,7 +286,7 @@ Updated 2023-02-10: Fix two Greek characters in General Symbol Menu: Ρ and Ε.
 該表格被 Shiki Suen 整理為如下格式（已去重複處理）、可直接用於 Swift 語言：
 
 > Shiki Suen 按：
-> * Big5 有些符號也並非與 Unicode (非 Surrogate Pair) 一一對應。比如說全形逗號就有兩種，其中一種不是給中文用的。這個符號被 macOS 視為 Surrogate Pair，但 MS Edge Chromium 並不支援這個 Surrogate Pair、而是顯示成兩個字符。直接以整個字串的形式交給 Swift 然後再按字元拆分或者去重複的話，可能就會傷到這類 Surrogate Pair。因此，這裡用 [String] 陣列處理。
+> * Big5 有些符號也並非與 Unicode (非 Surrogate Pair) 一一對應。比如說全形逗號就有兩種，其中一種不是給中文用的。這種符號被 macOS 視為 Surrogate Pair，但 MS Edge Chromium 並不支援這種 Surrogate Pair、而是顯示成兩個字符。直接以整個字串的形式交給 Swift 然後再按字元拆分或者去重複的話，可能就會傷到這類 Surrogate Pair。因此，這裡用 [String] 陣列處理。
 > * 漢音輸入法 5.0 for Windows 在這個符號模式下會自動記憶使用者最近用過的字符、且該特性無法關閉。這會影響到這個符號模式的候選字順序。因此，上表也好、下文整理好的內容也好，都不保證候選字順序與漢音輸入法原廠設定一致。竊以為這個順序本身也失去了意義。
 
 ```swift
