@@ -1,6 +1,6 @@
 # 漢音格式規格（2023-02-10）
 
-本文原作者 Mengjuei Hsieh (2011)，另由 Shiki Suen 增補 Ctrl+3 特殊符號表格之內容＋針對既有內容的兩處希臘字母訂正。
+本文原作者 Mengjuei Hsieh (2011)，另由 Shiki Suen 增補 Ctrl+3 特殊符號表格之內容＋針對既有內容的一些訂正。
 
 ## History
 
