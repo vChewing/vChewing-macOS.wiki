@@ -282,6 +282,9 @@ Updated 2023-02-10: Fix two Greek characters in General Symbol Menu: Ρ and Ε.
     ?	？	？
     空白鍵	全形空白
 ```
+
+> Shiki Suen 按：Big5 有些符號也並非與 Unicode (非 Surrogate Pair) 一一對應。比如說全形逗號就有兩種，其中一種不是給中文用的。這個符號被 macOS 視為 Surrogate Pair，但 MS Edge Chromium 並不支援這個 Surrogate Pair、而是顯示成兩個字符。
+
 該表格被 Shiki Suen 整理為如下格式、可直接用於 Swift 語言：
 ```swift
   private static let mapHaninKeyboardSymbols: [String: [String]] = [
