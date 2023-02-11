@@ -291,6 +291,7 @@ _	＿	ˍ
 > * Big5 有些符號也並非與 Unicode (非 Surrogate Pair) 一一對應。比如說全形逗號就有兩種，其中一種不是給中文用的。這種符號被 macOS 視為 Surrogate Pair，但 MS Edge Chromium 並不支援這種 Surrogate Pair、而是顯示成兩個字元。直接以整個字串的形式交給 Swift 然後再按字元拆分或者去重複的話，可能就會傷到這類 Surrogate Pair。雖然本人使用了一些新手段將這些 Surrogate Paired Characters 都換成了現在 Unicode 現成的一些單字元，但是……為了保險起見，這裡用 [String] 陣列處理。
 > * 漢音輸入法 5.0 for Windows 在這個符號模式下會自動記憶使用者最近用過的字元、且該特性無法關閉。這會影響到這個符號模式的候選字順序。因此，上表也好、下文整理好的內容也好，都不保證候選字順序與漢音輸入法原廠設定一致。竊以為這個順序本身也失去了意義。
 > * 下文亦有新增個別 漢音輸入法 5.0 for Windows 可能另外收錄的符號。
+> * 威注音輸入法 3.3.6 的漢音鍵盤符號模式的觸發方式並非「\」鍵，而是連續敲兩下「Alt+波浪符號鍵」才會觸發。
 
 ```swift
   private static let mapHaninKeyboardSymbols: [String: [String]] = [
